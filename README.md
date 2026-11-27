@@ -8,7 +8,7 @@
 <!-- Professional Introduction -->
 
 <h3 align="center">
-I am an optimistic and passionate Software Developer with a background in Information Technology. I enjoy embracing new challenges, learning emerging technologies and developing innovative solutions to real-world problems.
+I am an optimistic and passionate Software Developer who enjoys embracing new challenges, exploring emerging technologies, and building innovative solutions to real-world problems.
 </h3>
 
 <br>
