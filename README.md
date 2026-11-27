@@ -2,7 +2,7 @@
 <!-- Animated Introduction -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=35&pause=1000&color=36BCE4&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;I'm+Deborah+Berry+Asimwe;Software+Developer;Technology+Enthusiast;Nice+to+meet+you!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=35&pause=1000&color=36BCE4&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;I'm+Deborah+Berry+Asimwe;Software+Developer;Nice+to+meet+you!" alt="Typing SVG"/>
 </h1>
 
 <!-- Professional Introduction -->
